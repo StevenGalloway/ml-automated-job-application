@@ -1,0 +1,16 @@
+Dear Hiring Manager,
+
+I'm applying for the {{ job_title }} role at {{ company }}. My background in {{ focus_area }} aligns strongly with your needs, particularly around {{ top_match_skills|join(", ") }}.
+
+Notably, this application package was produced by a system I built to improve speed, quality, and consistency in the application workflow. The platform polls job sources on a fixed schedule, deduplicates and scores roles via an explainable rubric, and generates ATS-friendly tailored documents using retrieval over a structured project portfolio.
+
+Architecture (high level):
+- Ingestion: scheduled polling via a SERP provider
+- Storage: normalized jobs in SQLite with dedupe
+- Scoring: transparent rubric + reasons
+- Generation: template-driven tailoring over project “cards” (RAG-ready)
+
+If helpful, I’d be glad to walk through the design and how it reflects my approach to building reliable, measurable automation.
+
+Sincerely,
+{{ name }}

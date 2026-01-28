@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+config/config.yaml
+data/
+logs/
+*.sqlite3
+*.db
+.DS_Store
+AI_JOB_AUTOMATION_FULL_PLAN.md
+JOB_RADAR_CURRENT_BEHAVIOR.md

@@ -1,0 +1,64 @@
+app:
+  environment: dev
+  db_path: data/job_radar.sqlite3
+  log_dir: logs
+  poll_interval_minutes: 15
+
+serp_provider:
+  provider: serpapi   # serpapi | scraperapi (future)
+  api_key: "REPLACE_ME"
+  engine: google_jobs
+  gl: "us"
+  hl: "en"
+  num: 20
+  queries:
+    - "Solutions Architect remote"
+    - "Data Engineer remote"
+    - "Machine Learning Engineer remote"
+  locations:
+    - "Dallas, TX"
+    - "Remote"
+
+matching:
+  title_whitelist:
+    - "Solutions Architect"
+    - "Data Engineer"
+    - "Machine Learning"
+    - "ML Engineer"
+    - "Data Architect"
+  title_blacklist:
+    - "Intern"
+    - "Junior"
+  company_blocklist: []
+  remote_preference: true
+  min_score_to_notify: 70
+
+profile:
+  # Lightweight "personal ontology" for scoring + resume tailoring.
+  core_skills:
+    - "Python"
+    - "SQL"
+    - "Databricks"
+    - "Azure"
+    - "Data Engineering"
+    - "ML"
+    - "MLOps"
+    - "Architecture"
+  domains:
+    - "Technology"
+    - "Finance"
+    - "Energy"
+    - "Aviation"
+  seniority: "Senior / Principal / Lead"
+
+notifications:
+  email:
+    enabled: true
+    smtp_host: "smtp.gmail.com"
+    smtp_port: 587
+    smtp_use_tls: true
+    smtp_username: "REPLACE_ME"
+    smtp_password: "REPLACE_ME"   # use an app password if needed
+    from_email: "REPLACE_ME"
+    to_emails:
+      - "REPLACE_ME"

@@ -1,0 +1,24 @@
+{{ name }}
+{{ title }}
+{{ location }} | {{ email }} | {{ linkedin }} | {{ github }}
+
+SUMMARY
+{{ summary }}
+
+CORE SKILLS
+{% for skill in core_skills %}{{ skill }}{% if not loop.last %}, {% endif %}{% endfor %}
+
+EXPERIENCE HIGHLIGHTS (TARGETED)
+{% for proj in projects %}
+{{ proj.project_name }} — {{ proj.role }} ({{ proj.domain }})
+Tech: {% for t in proj.tech %}{{ t }}{% if not loop.last %}, {% endif %}{% endfor %}
+{% for b in proj.impact_bullets %}- {{ b }}
+{% endfor %}
+
+{% endfor %}
+
+PROFESSIONAL EXPERIENCE
+{{ experience_block }}
+
+EDUCATION
+{{ education_block }}
